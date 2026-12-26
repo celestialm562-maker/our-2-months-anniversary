@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11182b">
+<title>Two Months, A Thousand Little Feelings 🎀</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"><span>✦</span><span>♡</span><span>✧</span><span>✦</span><span>♡</span></div>
+<main class="shell">
+  <section id="intro" class="screen active">
+    <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+    <div class="envelope" aria-hidden="true"><div class="letter-peek">♡</div><div class="flap"></div></div>
+    <h1>Two Months,<br><em>A Thousand Little Feelings</em> 🎀</h1>
+    <p class="soft">A tiny world made with a whole lot of love.</p>
+    <button id="openLetter" class="primary">Open your letter ✨</button>
+  </section>
+
+  <section id="letter" class="screen">
+    <header class="topline"><span>FOR MY PICCHIIII ❤️</span><span>27 · 12 · 2026</span></header>
+    <h1 class="page-title">Two Months, A Thousand Little <span class="nowrap">Feelings&nbsp;🎀</span></h1>
+    <div class="progress"><div id="progressFill"></div></div>
+    <div class="page-meta"><span id="pageCount">PAGE 1 OF 4</span><span>TAKE YOUR TIME ♡</span></div>
+    <article id="letterContent" class="letter-card"></article>
+    <nav class="page-nav">
+      <button id="prevPage" class="secondary" disabled>← Previous</button>
+      <button id="nextPage" class="primary">Next page →</button>
+    </nav>
+  </section>
+
+  <section id="proposal" class="screen centered">
+    <div class="eyebrow">ONE LITTLE QUESTION</div>
+    <div class="star-ring" aria-hidden="true">✧</div>
+    <h1>One more chapter,<br><em>if you want it too...</em></h1>
+    <p class="proposal-copy">We chose to give this little story a chance once. And today, I want to ask you properly, with no pressure and all my heart:</p>
+    <h2>Will you choose me again, Picchi? ❤️</h2>
+    <div class="choices">
+      <button id="yesBtn" class="primary">YES, Potka! 💍</button>
+      <button id="noBtn" class="secondary">No</button>
+    </div>
+    <p class="tiny-note">Whatever you choose, your answer will be respected. ♡</p>
+    <div id="noResponse" class="response hidden">
+      <p>Taire jaa! Tor oi polar kache amr kache ashbi na! 🥰</p>
+      <p class="soft">Just kidding aside, it's okay. Thank you for being honest. ❤️</p>
+      <button id="jokingBtn" class="secondary">I was joking 😂</button>
+    </div>
+  </section>
+
+  <section id="yesEnding" class="screen centered">
+    <div class="celebration" aria-hidden="true"><span>✦</span><span>♡</span><span>✧</span><span>💛</span><span>✦</span></div>
+    <div class="ring-box"><div class="ring">◯</div></div>
+    <div class="eyebrow">SHE SAID YES</div>
+    <h1>Another little yes<br><em>for our story.</em> 💍</h1>
+    <p class="proposal-copy">A tiny virtual ring, a thousand happy sparkles, and one very excited Potka.</p>
+    <div class="storybook-scene">
+      <img class="kiss-illustration" src="assets/kiss-scene.png" alt="A dreamy storybook illustration of a couple sharing a gentle kiss beneath the moon, with a fluffy white kitten nearby">
+      <p>Amr shundoriiii picchi k ekta virtual kiss diye di🙈 pore jkn first time dekha hobe amader tkn eibhabei kiss debo🌝💋 ready thakben</p>
+    </div>
+    <h2>Someday, together... 🌙</h2>
+    <p class="proposal-copy">Doraemon movie dates, fuchka, rainy-day conversations, a rooftop swing, and our little kitty. Aaj amra shudhu amader little story ta choose korchi. Someday, jokhon amra dujon boro hobo, I hope we get to turn these little dreams into real memories.</p>
+    <button id="memoryBtn" class="primary">Save Our Little Memory 📸</button>
+    <p class="tiny-note">A little memory to keep?</p>
+    <button id="laterBtn" class="text-button">Maybe later 🥺</button>
+    <p id="savedMessage" class="soft hidden">Your little memory is ready. ❤️</p>
+    <div id="memoryPreview" class="memory-preview hidden">
+      <img id="memoryPreviewImage" alt="Your Two Months anniversary memory card">
+      <p class="tiny-note">Jaanu, jodi pic save na hoy taile screenshot niye nio 🎀 Khub effort diyeee likhsi. I hope eita pore u can realize how much effort your baby puts just to see a smile on ur face, so pls give a beautiful smile and gimme a kiss 🎀🫶🏻</p>
+    </div>
+    <canvas id="memoryCanvas" width="1200" height="1500" class="hidden"></canvas>
+    <footer>Forever yours,<br><strong>your potka ohi~</strong></footer>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

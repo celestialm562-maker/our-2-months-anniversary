@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap');
+:root{--navy:#11182b;--navy2:#1b2440;--wine:#6d2944;--gold:#d8b875;--cream:#fff7e9;--muted:#d8ccbf}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(circle at 20% 5%,#34304b 0,transparent 32%),radial-gradient(circle at 90% 90%,#4b263d 0,transparent 30%),var(--navy);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+.ambient{position:fixed;inset:0;pointer-events:none;overflow:hidden;color:#d8b87566}.ambient span{position:absolute;font-size:24px;animation:float 9s ease-in-out infinite}.ambient span:nth-child(1){top:12%;left:8%}.ambient span:nth-child(2){top:30%;right:8%;animation-delay:2s}.ambient span:nth-child(3){bottom:18%;left:12%;animation-delay:4s}.ambient span:nth-child(4){bottom:8%;right:20%;animation-delay:1s}.ambient span:nth-child(5){top:60%;right:4%;animation-delay:3s}
+@keyframes float{50%{transform:translateY(-18px) rotate(12deg);opacity:.45}}
+.shell{width:min(760px,100%);margin:auto;padding:24px 18px 60px;position:relative;z-index:1}
+.screen{display:none;min-height:calc(100vh - 48px);animation:appear .55s ease}.screen.active{display:flex;flex-direction:column}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#intro{align-items:center;justify-content:center;text-align:center;padding:36px 8px}
+.eyebrow,.topline,.page-meta{font-size:10px;letter-spacing:2.5px;color:var(--gold);font-weight:700}
+h1,h2{font-family:'Playfair Display',Georgia,serif;font-weight:500;line-height:1.2}
+h1{font-size:clamp(32px,7vw,52px);margin:20px 0 12px}h1 em{color:var(--gold);font-weight:500}
+.soft,.tiny-note{color:var(--muted);line-height:1.7}.soft{font-size:14px}.tiny-note{font-size:11px}
+.envelope{width:170px;height:112px;background:linear-gradient(145deg,#8a3a56,#57263f);border:1px solid #d8b87588;border-radius:8px;position:relative;margin:36px auto 24px;box-shadow:0 18px 55px #0005;overflow:hidden}
+.envelope:before,.envelope:after{content:"";position:absolute;bottom:0;width:0;height:0;border-style:solid;z-index:2}
+.envelope:before{left:0;border-width:0 85px 65px 0;border-color:transparent #9b4b62 transparent transparent}
+.envelope:after{right:0;border-width:0 0 65px 85px;border-color:transparent transparent transparent #7a354f}
+.flap{position:absolute;top:0;left:0;width:0;height:0;border-left:85px solid transparent;border-right:85px solid transparent;border-top:65px solid #b35b70;z-index:3}
+.letter-peek{position:absolute;left:62px;top:22px;color:var(--gold);font-size:35px}
+button{font:600 13px 'DM Sans',sans-serif;border:0;border-radius:999px;padding:14px 22px;cursor:pointer;transition:transform .18s,filter .18s}
+button:active{transform:scale(.97)}button:disabled{opacity:.35;cursor:not-allowed}
+.primary{background:linear-gradient(135deg,#e2c98f,#c69b55);color:#261b22;box-shadow:0 8px 24px #d8b87522}
+.secondary{background:#ffffff0b;border:1px solid #d8b87577;color:var(--cream)}
+#openLetter{margin-top:22px}
+.topline{display:flex;justify-content:space-between;gap:12px;padding:8px 2px 18px;border-bottom:1px solid #d8b87544}
+.page-title{font-size:clamp(26px,5vw,36px);margin:22px 0 16px}
+.progress{height:3px;background:#ffffff18;border-radius:9px;overflow:hidden}.progress div{height:100%;width:25%;background:var(--gold);transition:width .3s}
+.page-meta{display:flex;justify-content:space-between;margin:12px 0 18px;font-size:9px}
+.letter-card{background:linear-gradient(145deg,#fff9ef,#f8eddf);color:#342638;border:1px solid #d8b87588;border-radius:18px;padding:clamp(22px,5vw,42px);box-shadow:0 22px 65px #0004;font-size:15px;line-height:1.9;white-space:normal}
+.letter-card p{margin:0 0 17px}.letter-card p:last-child{margin-bottom:0}.letter-card .letter-heading{font-family:'Playfair Display',Georgia,serif;font-size:20px;color:#813c55;font-style:italic;margin-top:8px}
+.page-nav{display:flex;justify-content:space-between;gap:12px;margin:20px 0 12px}.page-nav button{min-width:132px}
+.centered{align-items:center;text-align:center;justify-content:center;padding:42px 4px}
+.star-ring{font-size:64px;color:var(--gold);margin:24px 0 4px;text-shadow:0 0 35px #d8b87577}
+.proposal-copy{max-width:570px;color:var(--muted);line-height:1.85;font-size:14px}
+.centered h2{font-size:clamp(22px,5vw,30px);color:var(--gold);margin:12px 0 22px}
+.choices{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:12px 0}
+.response{margin-top:18px;padding:20px;border:1px solid #d8b87555;background:#ffffff08;border-radius:16px;max-width:520px;line-height:1.7}
+.hidden{display:none!important}
+.ring-box{width:112px;height:90px;border:1px solid #d8b87588;border-radius:14px;background:linear-gradient(145deg,#7c344f,#321e38);display:grid;place-items:center;margin:8px auto 22px;box-shadow:0 14px 45px #0005;animation:pop .7s ease}
+.ring{font-size:66px;color:#f0d28e;text-shadow:0 0 18px #f4d98b}
+@keyframes pop{0%{transform:scale(.6) rotate(-12deg);opacity:0}70%{transform:scale(1.08)}100%{transform:scale(1);opacity:1}}
+.celebration{font-size:25px;color:var(--gold);letter-spacing:12px;animation:float 4s infinite}
+.storybook-scene{width:min(500px,100%);margin:20px auto;padding:26px 18px 20px;border:1px solid #d8b87566;border-radius:18px;background:linear-gradient(180deg,#202a4b,#4c2945);box-shadow:inset 0 0 40px #d8b87512}
+.moon{font-size:42px;color:#f2dca9}.scene-stars{color:var(--gold);margin:6px}.two-hearts{font-size:30px;color:#efb4c7}.kitten{font-size:42px;margin:10px}.storybook-scene p{font-family:'Playfair Display',Georgia,serif;font-size:18px;color:#fff2dd}
+.text-button{background:transparent;color:var(--muted);text-decoration:underline;padding:10px}
+footer{margin-top:30px;color:var(--muted);font-family:'Playfair Display',Georgia,serif;font-style:italic;line-height:1.8}footer strong{color:var(--gold);font-size:21px}
+@media(max-width:480px){.shell{padding:14px 13px 40px}.letter-card{font-size:14px;line-height:1.82;padding:21px 18px}.topline{font-size:8px;letter-spacing:1.6px}.page-meta{font-size:8px}.page-nav button{min-width:0;flex:1;padding:13px 12px}.centered{padding:28px 2px}.choices{width:100%}.choices button{flex:1}.proposal-copy{font-size:13px}}
+
+
+/* Keep the final title phrase and bow together on narrow screens. */
+.nowrap{white-space:nowrap}
+
+.kiss-illustration{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:16 / 9;
+  object-fit:cover;
+  border:1px solid #d8b87588;
+  border-radius:12px;
+  box-shadow:0 10px 28px #0005;
+}
+.storybook-scene{padding:14px}
+.storybook-scene p{margin:16px 4px 2px;text-align:center}
+
+.memory-preview{width:min(420px,100%);margin:18px auto 8px}
+.memory-preview img{display:block;width:100%;height:auto;border:1px solid #d8b875;border-radius:12px;box-shadow:0 10px 28px #0005;background:#151d35;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}
+.memory-preview .tiny-note{margin-top:10px}
